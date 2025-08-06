@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "927772249403",
+    "project_id": "silwal-assignment2",
+    "storage_bucket": "silwal-assignment2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927772249403:android:fa109fcd6508c6c16d3b1e",
+        "android_client_info": {
+          "package_name": "com.example.silwal_assignment2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1sPielU2tK8IL_SlDG4qqc5htoK4-8c8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
